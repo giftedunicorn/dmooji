@@ -112,5 +112,5 @@ Dmoojiは、東洋と西洋のストリーミング文化の架け橋となる�
 
 <div align="center">
   <p>❤️ Dmoojiチームより</p>
-  <p>© 2024 Dmooji. すべての権利を保有。</p>
+  <p>© 2024 Dmooji. <a href="LICENSE">MITNC-1.0</a></p>
 </div>

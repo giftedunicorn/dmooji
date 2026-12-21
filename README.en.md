@@ -112,5 +112,5 @@ Special thanks to:
 
 <div align="center">
   <p>❤️ Made with love by the Dmooji Team</p>
-  <p>© 2024 Dmooji. All rights reserved.</p>
+  <p>© 2024 Dmooji. <a href="LICENSE">MITNC-1.0</a></p>
 </div>

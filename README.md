@@ -112,5 +112,5 @@ Dmooji 诞生于连接东西方流媒体文化的愿望。虽然弹幕在亚洲�
 
 <div align="center">
   <p>❤️ 由 Dmooji 团队制作</p>
-  <p>© 2024 Dmooji. 保留所有权利。</p>
+  <p>© 2024 Dmooji. <a href="LICENSE">MITNC-1.0</a></p>
 </div>
